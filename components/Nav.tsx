@@ -22,7 +22,9 @@ export default function Nav() {
           </div>
 
           <a
-            href="#"
+            href="/CV-Manuela-Henao.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-lg border border-border px-4 py-2 transition-colors hover:border-accent"
           >
             CV ↓

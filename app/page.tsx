@@ -2,6 +2,8 @@ import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import Projects from "@/components/Projects";
 import About from "@/components/About";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 
 export default function Page() {
   return (
@@ -14,10 +16,9 @@ export default function Page() {
 
         <About />
 
-        <section id="contacto" className="mx-auto max-w-5xl px-6 py-24">
-          <p className="text-sm text-muted">// Sección: Contacto</p>
-        </section>
+        <Contact />
       </main>
+      <Footer />
     </>
   );
 }
