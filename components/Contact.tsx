@@ -83,7 +83,7 @@ export default function Contact() {
         ¿Trabajamos juntos?
       </h2>
       <p className="mb-9 text-muted">
-        Estoy abierta a oportunidades freelance y empleos junior/full stack.
+        Estoy abierta a oportunidades freelance y empleos como desarrolladora full stack.
       </p>
 
       <div className="flex flex-wrap justify-center gap-4">

@@ -28,7 +28,7 @@ export default function About() {
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr]">
           <div>
             <p className="mb-4 text-muted">
-              Soy desarrolladora full stack con formación autodidacta y
+              Soy desarrolladora full stack con amplio aprendizaje autodidacta y
               experiencia construyendo{" "}
               <strong className="font-semibold text-foreground">
                 productos reales de punta a punta
