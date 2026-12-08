@@ -1,5 +1,6 @@
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
+import Projects from "@/components/Projects";
 
 export default function Page() {
   return (
@@ -8,9 +9,7 @@ export default function Page() {
       <main className="flex-1">
         <Hero />
 
-        <section id="proyectos" className="mx-auto max-w-5xl px-6 py-24">
-          <p className="text-sm text-muted">// Sección: Proyectos</p>
-        </section>
+        <Projects />
 
         <section id="sobre-mi" className="mx-auto max-w-5xl px-6 py-24">
           <p className="text-sm text-muted">// Sección: Sobre mí</p>
