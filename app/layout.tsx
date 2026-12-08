@@ -13,9 +13,30 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://portafolio-manuela.vercel.app"),
   title: "Manuela Henao Duque — Desarrolladora Full Stack",
   description:
-    "Portafolio de Manuela Henao, desarrolladora full stack. Proyectos con React, Next.js, Node.js, TypeScript e IA.",
+    "Portafolio de Manuela Henao Duque, desarrolladora full stack en Medellín, Colombia. Proyectos con React, Next.js, Node.js, TypeScript e IA aplicada.",
+  keywords: [
+    "desarrolladora full stack",
+    "frontend developer",
+    "backend developer",
+    "React",
+    "Next.js",
+    "Node.js",
+    "TypeScript",
+    "Medellín",
+    "Colombia",
+  ],
+  authors: [{ name: "Manuela Henao Duque" }],
+  openGraph: {
+    title: "Manuela Henao Duque — Desarrolladora Full Stack",
+    description:
+      "Portafolio de Manuela Henao Duque, desarrolladora full stack en Medellín, Colombia. Proyectos con React, Next.js, Node.js, TypeScript e IA aplicada.",
+    type: "website",
+    locale: "es_CO",
+    siteName: "Manuela Henao Duque",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

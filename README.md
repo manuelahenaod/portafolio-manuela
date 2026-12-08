@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portafolio — Manuela Henao Duque
 
-## Getting Started
+Portafolio personal de una página desarrollado con **Next.js + TypeScript + Tailwind CSS**. Presenta mi perfil como desarrolladora full stack y tres proyectos reales: Dovia, Globalance y un GitHub MCP Server.
 
-First, run the development server:
+## Stack
+
+- **Framework:** Next.js 16 (App Router) + React
+- **Lenguaje:** TypeScript
+- **Estilos:** Tailwind CSS v4
+- **Optimización de imágenes:** `next/image`
+- **Imagen para redes (Open Graph):** generada con `next/og`
+- **CI/CD:** GitHub Actions (build + lint en cada push)
+
+## Secciones
+
+- **Hero** — presentación, ubicación (Medellín, Colombia), disponibilidad y CTAs
+- **Proyectos** — Dovia (frontend), Globalance (backend) y GitHub MCP Server (IA), con links a demo y código
+- **Sobre mí** — perfil y stack tecnológico agrupado
+- **Contacto** — email, LinkedIn, GitHub y CV en PDF
+
+## Correr localmente
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Estructura
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+app/
+  layout.tsx          # Molde raíz: metadata, fuentes, estilos globales
+  page.tsx            # Página única que compone las secciones
+  globals.css         # Tema de colores (paleta morada) y utilidades
+  icon.svg            # Favicon
+  opengraph-image.tsx # Imagen generada para compartir en redes
+components/
+  Nav.tsx             # Navegación sticky con anclas
+  Hero.tsx            # Sección inicial con foto
+  Projects.tsx        # Tarjetas de proyectos
+  About.tsx           # Perfil y stack
+  Contact.tsx         # Links de contacto con iconos oficiales
+  Footer.tsx          # Pie de página
+public/
+  CV-Manuela-Henao.pdf
+  foto-perfil.jpeg
+```
 
-## Learn More
+## Contacto
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Email:** manuelahenaod19@gmail.com
+- **LinkedIn:** [linkedin.com/in/manuelahenaod](https://www.linkedin.com/in/manuelahenaod/)
+- **GitHub:** [github.com/manuelahenaod](https://github.com/manuelahenaod)
