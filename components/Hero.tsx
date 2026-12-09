@@ -1,6 +1,7 @@
 import Image from "next/image";
+import type { Dictionary } from "@/app/[lang]/dictionaries";
 
-export default function Hero() {
+export default function Hero({ dict }: { dict: Dictionary }) {
   return (
     <header id="inicio" className="relative overflow-hidden py-28">
       {/* Glows morados de fondo */}
@@ -17,19 +18,17 @@ export default function Hero() {
         <div className="w-full md:flex-1">
           <span className="mb-6 inline-block rounded-full border border-border bg-chip px-3.5 py-1.5 text-xs text-muted">
             <span className="mr-2 text-[#a78bfa]">●</span>
-            Medellín, Colombia — Disponible para nuevas oportunidades
+            {dict.hero.badge}
           </span>
 
           <h1 className="mb-5 text-4xl leading-tight font-bold tracking-tight sm:text-5xl">
-            Hola, soy <span className="grad-text">Manuela Henao</span>
+            {dict.hero.greeting} <span className="grad-text">Manuela Henao</span>
             <br />
-            Desarrolladora Full Stack
+            {dict.hero.role}
           </h1>
 
           <p className="mb-9 max-w-xl text-lg text-muted">
-            Construyo aplicaciones web con React, Node.js y TypeScript. Codeo con
-            intención: productos que resuelven problemas reales, uniendo diseño,
-            infraestructura e IA desde la primera línea.
+            {dict.hero.description}
           </p>
 
           <div className="flex flex-wrap gap-3.5">
@@ -37,20 +36,20 @@ export default function Hero() {
               href="#proyectos"
               className="grad-bg rounded-xl px-6 py-3.5 font-semibold text-white shadow-[0_6px_24px_rgba(168,85,247,0.35)] transition-transform hover:-translate-y-0.5"
             >
-              Ver proyectos
+              {dict.hero.ctaProjects}
             </a>
             <a
               href="#contacto"
               className="rounded-xl border border-border px-6 py-3.5 font-semibold transition-all hover:-translate-y-0.5 hover:border-accent"
             >
-              Contactarme
+              {dict.hero.ctaContact}
             </a>
           </div>
         </div>
 
         <Image
           src="/foto-perfil.jpeg"
-          alt="Foto de Manuela Henao"
+          alt={dict.hero.photoAlt}
           width={288}
           height={288}
           priority

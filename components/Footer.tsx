@@ -1,7 +1,9 @@
-export default function Footer() {
+import type { Dictionary } from "@/app/[lang]/dictionaries";
+
+export default function Footer({ dict }: { dict: Dictionary }) {
   return (
     <footer className="border-t border-border py-7 text-center text-xs text-muted">
-      © 2026 Manuela Henao — Hecho con Next.js, Tailwind y ganas.
+      {dict.footer.text}
     </footer>
   );
 }

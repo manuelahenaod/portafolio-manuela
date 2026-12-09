@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "Manuela Henao Duque — Full Stack Developer",
+    "description": "Portfolio of Manuela Henao Duque, full stack developer in Medellín, Colombia. Projects with React, Next.js, Node.js, TypeScript and applied AI.",
+    "keywords": [
+      "full stack developer",
+      "frontend developer",
+      "backend developer",
+      "React",
+      "Next.js",
+      "Node.js",
+      "TypeScript",
+      "Medellín",
+      "Colombia"
+    ]
+  },
+  "nav": {
+    "projects": "Projects",
+    "about": "About me",
+    "contact": "Contact",
+    "cv": "CV ↓",
+    "language": "Language"
+  },
+  "hero": {
+    "badge": "Medellín, Colombia — Open to new opportunities",
+    "greeting": "Hi, I'm",
+    "role": "Full Stack Developer",
+    "description": "I build web applications with React, Node.js and TypeScript. I code with intention: products that solve real problems, combining design, infrastructure and AI from the first line.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Get in touch",
+    "photoAlt": "Photo of Manuela Henao"
+  },
+  "projects": {
+    "eyebrow": "Portfolio",
+    "title": "Featured projects",
+    "description": "Three projects I built end to end: real problems, technical decisions and code in production.",
+    "demo": "▶ Demo",
+    "code": "⌘ Code",
+    "items": [
+      {
+        "name": "Dovia",
+        "tag": "Frontend",
+        "description": "Inclusive job portal for people with disabilities (Argentina and Colombia): candidate app and company backoffice with a kanban pipeline."
+      },
+      {
+        "name": "Globalance",
+        "tag": "Backend",
+        "description": "Multi-currency wallet (ARS/USD/EUR) for freelancers. REST API with atomic transactions, idempotency and validations for balance consistency."
+      },
+      {
+        "name": "GitHub MCP Server",
+        "tag": "AI",
+        "description": "Server that lets AI agents query GitHub repositories in natural language: read files, search code and list issues and PRs."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "Profile",
+    "paragraphs": [
+      [
+        {
+          "text": "I'm a full stack developer with extensive self-taught learning and experience building ",
+          "bold": false
+        },
+        {
+          "text": "end-to-end real products",
+          "bold": true
+        },
+        {
+          "text": ": frontend with React and Next.js, backend with Node.js and REST APIs on PostgreSQL.",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Before programming I worked in the ",
+          "bold": false
+        },
+        {
+          "text": "commercial area",
+          "bold": true
+        },
+        {
+          "text": ", where I learned to analyze problems, resolve issues and communicate with different profiles — skills I apply when understanding what the user needs before writing code.",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Today I use ",
+          "bold": false
+        },
+        {
+          "text": "AI as a regular part of my workflow",
+          "bold": true
+        },
+        {
+          "text": " to program, refactor and write tests, and I build my own projects at this intersection of software development and artificial intelligence.",
+          "bold": false
+        }
+      ]
+    ],
+    "stack": [
+      {
+        "group": "Frontend",
+        "techs": ["React", "Next.js", "TypeScript", "JavaScript"]
+      },
+      {
+        "group": "Backend",
+        "techs": ["Node.js", "Express", "REST APIs", "PostgreSQL"]
+      },
+      {
+        "group": "Tools",
+        "techs": ["Git / GitHub", "CI/CD", "Vitest", "Playwright", "AI / MCP"]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Shall we work together?",
+    "description": "I'm open to freelance opportunities and full stack developer roles.",
+    "cv": "CV (PDF)"
+  },
+  "footer": {
+    "text": "© 2026 Manuela Henao — Built with Next.js, Tailwind and love."
+  }
+}

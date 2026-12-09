@@ -2,9 +2,17 @@ import { ImageResponse } from "next/og";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Manuela Henao Duque — Desarrolladora Full Stack";
+export const alt = "Manuela Henao Duque — Full Stack Developer";
 
-export default function OpengraphImage() {
+export default async function OpengraphImage({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}) {
+  const { lang } = await params;
+  const role =
+    lang === "en" ? "Full Stack Developer" : "Desarrolladora Full Stack";
+
   return new ImageResponse(
     (
       <div
@@ -74,11 +82,11 @@ export default function OpengraphImage() {
             marginBottom: 32,
           }}
         >
-          Desarrolladora Full Stack
+          {role}
         </div>
 
         <div style={{ fontSize: 30, color: "#a49cbe" }}>
-          React · Next.js · Node.js · TypeScript · IA
+          React · Next.js · Node.js · TypeScript · AI
         </div>
       </div>
     ),

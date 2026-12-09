@@ -1,19 +1,7 @@
-const stack = [
-  {
-    group: "Frontend",
-    techs: ["React", "Next.js", "TypeScript", "JavaScript"],
-  },
-  {
-    group: "Backend",
-    techs: ["Node.js", "Express", "APIs REST", "PostgreSQL"],
-  },
-  {
-    group: "Herramientas",
-    techs: ["Git / GitHub", "CI/CD", "Vitest", "Playwright", "IA / MCP"],
-  },
-];
+import { Fragment } from "react";
+import type { Dictionary } from "@/app/[lang]/dictionaries";
 
-export default function About() {
+export default function About({ dict }: { dict: Dictionary }) {
   return (
     <section
       id="sobre-mi"
@@ -21,43 +9,38 @@ export default function About() {
     >
       <div className="mx-auto max-w-5xl px-6">
         <p className="mb-2.5 text-sm font-semibold tracking-[0.14em] uppercase grad-text">
-          Sobre mí
+          {dict.about.eyebrow}
         </p>
-        <h2 className="mb-10 text-3xl font-bold tracking-tight">Perfil</h2>
+        <h2 className="mb-10 text-3xl font-bold tracking-tight">
+          {dict.about.title}
+        </h2>
 
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr]">
           <div>
-            <p className="mb-4 text-muted">
-              Soy desarrolladora full stack con amplio aprendizaje autodidacta y
-              experiencia construyendo{" "}
-              <strong className="font-semibold text-foreground">
-                productos reales de punta a punta
-              </strong>
-              : frontend con React y Next.js, backend con Node.js y APIs REST
-              sobre PostgreSQL.
-            </p>
-            <p className="mb-4 text-muted">
-              Antes de programar trabajé en el{" "}
-              <strong className="font-semibold text-foreground">
-                área comercial
-              </strong>
-              , donde aprendí a analizar problemas, resolver incidencias y
-              comunicarme con perfiles distintos — habilidades que aplico al
-              entender qué necesita el usuario antes de escribir código.
-            </p>
-            <p className="text-muted">
-              Hoy uso{" "}
-              <strong className="font-semibold text-foreground">
-                IA como parte habitual de mi flujo de trabajo
-              </strong>{" "}
-              para programar, refactorizar y escribir pruebas, y construyo
-              proyectos propios en este cruce entre desarrollo e inteligencia
-              artificial.
-            </p>
+            {dict.about.paragraphs.map((paragraph, pi) => (
+              <p
+                key={pi}
+                className={
+                  pi < dict.about.paragraphs.length - 1
+                    ? "mb-4 text-muted"
+                    : "text-muted"
+                }
+              >
+                {paragraph.map((segment, si) =>
+                  segment.bold ? (
+                    <strong key={si} className="font-semibold text-foreground">
+                      {segment.text}
+                    </strong>
+                  ) : (
+                    <Fragment key={si}>{segment.text}</Fragment>
+                  ),
+                )}
+              </p>
+            ))}
           </div>
 
           <div>
-            {stack.map((item) => (
+            {dict.about.stack.map((item) => (
               <div key={item.group} className="mb-5">
                 <h4 className="mb-2.5 text-xs font-semibold tracking-[0.1em] text-muted uppercase">
                   {item.group}

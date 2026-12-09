@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "Manuela Henao Duque — Desarrolladora Full Stack",
+    "description": "Portafolio de Manuela Henao Duque, desarrolladora full stack en Medellín, Colombia. Proyectos con React, Next.js, Node.js, TypeScript e IA aplicada.",
+    "keywords": [
+      "desarrolladora full stack",
+      "frontend developer",
+      "backend developer",
+      "React",
+      "Next.js",
+      "Node.js",
+      "TypeScript",
+      "Medellín",
+      "Colombia"
+    ]
+  },
+  "nav": {
+    "projects": "Proyectos",
+    "about": "Sobre mí",
+    "contact": "Contacto",
+    "cv": "CV ↓",
+    "language": "Idioma"
+  },
+  "hero": {
+    "badge": "Medellín, Colombia — Disponible para nuevas oportunidades",
+    "greeting": "Hola, soy",
+    "role": "Desarrolladora Full Stack",
+    "description": "Construyo aplicaciones web con React, Node.js y TypeScript. Codeo con intención: productos que resuelven problemas reales, uniendo diseño, infraestructura e IA desde la primera línea.",
+    "ctaProjects": "Ver proyectos",
+    "ctaContact": "Contactarme",
+    "photoAlt": "Foto de Manuela Henao"
+  },
+  "projects": {
+    "eyebrow": "Portafolio",
+    "title": "Proyectos destacados",
+    "description": "Tres proyectos donde hice de punta a punta: problemas reales, decisiones técnicas y código en producción.",
+    "demo": "▶ Demo",
+    "code": "⌘ Código",
+    "items": [
+      {
+        "name": "Dovia",
+        "tag": "Frontend",
+        "description": "Portal de empleo inclusivo para personas con discapacidad (Argentina y Colombia): app de candidato y backoffice de empresas con pipeline kanban."
+      },
+      {
+        "name": "Globalance",
+        "tag": "Backend",
+        "description": "Billetera multidivisa (ARS/USD/EUR) para freelancers. API REST con transacciones atómicas, idempotencia y validaciones para consistencia de saldos."
+      },
+      {
+        "name": "GitHub MCP Server",
+        "tag": "IA",
+        "description": "Servidor que permite a agentes de IA consultar repositorios de GitHub en lenguaje natural: leer archivos, buscar código y listar issues y PRs."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Sobre mí",
+    "title": "Perfil",
+    "paragraphs": [
+      [
+        {
+          "text": "Soy desarrolladora full stack con amplio aprendizaje autodidacta y experiencia construyendo ",
+          "bold": false
+        },
+        {
+          "text": "productos reales de punta a punta",
+          "bold": true
+        },
+        {
+          "text": ": frontend con React y Next.js, backend con Node.js y APIs REST sobre PostgreSQL.",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Antes de programar trabajé en el ",
+          "bold": false
+        },
+        {
+          "text": "área comercial",
+          "bold": true
+        },
+        {
+          "text": ", donde aprendí a analizar problemas, resolver incidencias y comunicarme con perfiles distintos — habilidades que aplico al entender qué necesita el usuario antes de escribir código.",
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Hoy uso ",
+          "bold": false
+        },
+        {
+          "text": "IA como parte habitual de mi flujo de trabajo",
+          "bold": true
+        },
+        {
+          "text": " para programar, refactorizar y escribir pruebas, y construyo proyectos propios en este cruce entre desarrollo e inteligencia artificial.",
+          "bold": false
+        }
+      ]
+    ],
+    "stack": [
+      {
+        "group": "Frontend",
+        "techs": ["React", "Next.js", "TypeScript", "JavaScript"]
+      },
+      {
+        "group": "Backend",
+        "techs": ["Node.js", "Express", "APIs REST", "PostgreSQL"]
+      },
+      {
+        "group": "Herramientas",
+        "techs": ["Git / GitHub", "CI/CD", "Vitest", "Playwright", "IA / MCP"]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "¿Trabajamos juntos?",
+    "description": "Estoy abierta a oportunidades freelance y empleos como desarrolladora full stack.",
+    "cv": "CV (PDF)"
+  },
+  "footer": {
+    "text": "© 2026 Manuela Henao — Hecho con Next.js, Tailwind y ganas."
+  }
+}
